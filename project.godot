@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="DdventFlappyBot"
-run/main_scene="uid://b8dyuvy1h61pr"
+run/main_scene="uid://xmkypmg0vo4h"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 

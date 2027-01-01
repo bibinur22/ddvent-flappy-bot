@@ -55,7 +55,8 @@ func _on_scored() -> void: #NEW
 
 func _on_player_died() -> void: #NEW
 	game_over = true
-	message_label.text = "oh no, the reindeer are not impressed :(\npress space to try again"
+	message_label.text = "oh no, santa crashed!
+	the gifts are late :(\npress space to try again"
 	message_label.show()
 	await get_tree().create_timer(0.5).timeout
 	#"await" pauses this function for half a second so you can't instantly restart

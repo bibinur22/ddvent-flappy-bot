@@ -25,6 +25,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump"):
 		velocity.y = FLAP_STRENGTH
 		started = true
+		$AudioStreamPlayer2D.play()
 		#we SET the y velocity here instead of adding to it, so all of the jumps seem the same
 
 	if not started:

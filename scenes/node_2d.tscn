@@ -1,20 +1,32 @@
 [gd_scene format=4 uid="uid://xmkypmg0vo4h"]
 
 [ext_resource type="Script" uid="uid://buj1y0k857io5" path="res://scripts/main_scene.gd" id="1_rnjyy"]
-[ext_resource type="Texture2D" uid="uid://dy7airxfqcnr2" path="res://icon.svg" id="2_4vge2"]
+[ext_resource type="Texture2D" uid="uid://cken0ygcl0jat" path="res://sky.png" id="2_rnjyy"]
 [ext_resource type="PackedScene" uid="uid://cyg14ybrm7i3b" path="res://scenes/player.tscn" id="3_04qyp"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pu3yx"]
-texture = ExtResource("2_4vge2")
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rnjyy"]
+texture = ExtResource("2_rnjyy")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
 0:1/0 = 0
 1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_7ykc4"]
 tile_size = Vector2i(64, 64)
-sources/0 = SubResource("TileSetAtlasSource_pu3yx")
+sources/0 = SubResource("TileSetAtlasSource_rnjyy")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pw63i"]
 size = Vector2(3000, 64)
